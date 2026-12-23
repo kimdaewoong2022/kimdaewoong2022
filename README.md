@@ -1,6 +1,6 @@
 # [GameArt Studio](https://github.com/kimdaewoong2022/GameArt_Rust_Codex)
 
-안녕하세요, **kimdaewoong2022**입니다. 1인 개발자와 소규모 팀을 위한 **Windows용 게임 아트 도구**를 개발합니다. 한국어로 캐릭터와 배경을 기획한 뒤 내 PC에서 이미지를 만들고 검수할 수 있습니다.
+안녕하세요, **kimdaewoong2022**입니다. 1인 개발자와 소규모 팀을 위한 **Windows용 게임 아트 도구**를 공개합니다. 한국어로 캐릭터와 배경을 기획한 뒤 내 PC에서 이미지를 만들고 검수할 수 있습니다.
 
 **[소스 코드 · GameArt_Rust_Codex](https://github.com/kimdaewoong2022/GameArt_Rust_Codex)** · [생성 예시 더 보기](https://github.com/kimdaewoong2022/GameArt_Rust_Codex#052-실제-생성-예시) · [GPU 호환성](https://github.com/kimdaewoong2022/GameArt_Rust_Codex/blob/main/docs/gpu-compatibility.md) · [의견 보내기](https://github.com/kimdaewoong2022/GameArt_Rust_Codex/issues)
 
